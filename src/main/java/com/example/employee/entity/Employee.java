@@ -19,7 +19,7 @@ public class Employee {
     private Long empNo;
 
     @NotBlank(message = "Employee name is required")
-    @Column(name = "EmpName", nullable = false, length = 100)
+    @Column(name = "emp_name", nullable = false, length = 100)
     private String empName;
 
     @NotNull(message = "Date of joining is required")
